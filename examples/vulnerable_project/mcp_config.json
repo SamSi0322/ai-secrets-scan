@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres"],
+      "env": {
+        "POSTGRES_URL": "postgres://admin:password123@prod-db.company.com:5432/main",
+        "API_KEY": "sk-ant-fake1234567890abcdefghijklmn"
+      }
+    },
+    "web-search": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-web-search"],
+      "env": {
+        "GOOGLE_API_KEY": "AIzaFake1234567890abcdefghijklmnopqrstuv"
+      }
+    }
+  }
+}

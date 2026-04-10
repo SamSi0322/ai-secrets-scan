@@ -1,0 +1,18 @@
+llm:
+  provider: openai
+  api_key: "sk-fake1234567890abcdefghijklmnop"
+  model: gpt-4o
+  max_tokens: 4096
+
+vector_store:
+  provider: pinecone
+  api_key: "pcsk_fake1234567890abcdefgh"
+  index: "my-index"
+  environment: "us-east-1"
+
+embeddings:
+  provider: huggingface
+  token: "hf_fake1234567890abcdefghijklmnopqrstuv"
+
+auth:
+  bearer_token: "bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fakepayload"
